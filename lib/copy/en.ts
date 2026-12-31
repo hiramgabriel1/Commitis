@@ -114,7 +114,6 @@ export const en: Copy = {
     vacant: "This spot is for your record", vacantText: "Leave your username at the front desk",
   },
   last: "The first step is giving your username.",
-  legal: "Satire made with public GitHub data. The patients on file are a snapshot from December 31, 2026. Not affiliated with GitHub. Not medical advice.",
   back: "Back to the front desk",
   lost: { title: "No pulse.", text: "That user does not exist on GitHub, or is an organization.", action: "Try another username" },
   full: { title: "Waiting room full.", text: "GitHub did not answer, or we hit its request limit. Try again in a few minutes.", action: "Try again" },

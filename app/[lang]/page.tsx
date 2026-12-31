@@ -27,10 +27,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           <Admit lang={lang} id="alta" />
         </section>
       </main>
-      <footer className="foot">
-        <p>{t.legal}</p>
-        <a href="#inicio">{t.back}</a>
-      </footer>
     </>
   );
 }

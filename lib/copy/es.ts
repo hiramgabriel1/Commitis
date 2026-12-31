@@ -114,7 +114,6 @@ export const es = {
     vacant: "Este hueco es para tu expediente", vacantText: "Deja tu username en recepción",
   },
   last: "El primer paso es dar tu username.",
-  legal: "Sátira hecha con datos públicos de GitHub. Los pacientes del archivo son una foto del 31 de diciembre de 2026. Sin afiliación con GitHub. No es consejo médico.",
   back: "Volver a recepción",
   lost: { title: "Sin pulso.", text: "Ese usuario no existe en GitHub, o es una organización.", action: "Probar con otro usuario" },
   full: { title: "Sala llena.", text: "GitHub no respondió o llegamos a su límite de consultas. Intenta en unos minutos.", action: "Intentar de nuevo" },
