@@ -1,0 +1,1452 @@
+{
+ "hiramgabriel1": {
+  "user": "hiramgabriel1",
+  "name": "@hiram.dev",
+  "bio": "Backend Developer",
+  "repos": 164,
+  "born": [
+   {
+    "name": "ALoveStoryYear",
+    "dead": true
+   },
+   {
+    "name": "ValyApp",
+    "dead": true
+   },
+   {
+    "name": "hologram-nairin",
+    "dead": true
+   },
+   {
+    "name": "anydesk-config",
+    "dead": true
+   },
+   {
+    "name": "valy-fe",
+    "dead": true
+   },
+   {
+    "name": "Instantia-BE",
+    "dead": true
+   },
+   {
+    "name": "Instantia-FE",
+    "dead": true
+   },
+   {
+    "name": "searchUsersJ",
+    "dead": true
+   },
+   {
+    "name": "Portpeek",
+    "dead": true
+   },
+   {
+    "name": "Monty",
+    "dead": true
+   },
+   {
+    "name": "nightdev_rep",
+    "dead": false
+   },
+   {
+    "name": "guapets",
+    "dead": true
+   },
+   {
+    "name": "Rflow-api",
+    "dead": false
+   },
+   {
+    "name": "Rflow",
+    "dead": false
+   },
+   {
+    "name": "devshub-cli",
+    "dead": true
+   },
+   {
+    "name": "yarda-app",
+    "dead": true
+   },
+   {
+    "name": "hasper.sh",
+    "dead": false
+   },
+   {
+    "name": "demo",
+    "dead": true
+   },
+   {
+    "name": "rubyflow-frontend",
+    "dead": true
+   },
+   {
+    "name": "Huntleads",
+    "dead": true
+   },
+   {
+    "name": "scuba-cat",
+    "dead": true
+   },
+   {
+    "name": "glowShot",
+    "dead": false
+   }
+  ],
+  "bornCount": 22,
+  "deadCount": 17,
+  "langs": [
+   {
+    "name": "TypeScript",
+    "n": 8
+   },
+   {
+    "name": "Python",
+    "n": 3
+   },
+   {
+    "name": "Java",
+    "n": 2
+   },
+   {
+    "name": "Batchfile",
+    "n": 1
+   },
+   {
+    "name": "CSS",
+    "n": 1
+   }
+  ],
+  "sample": 100,
+  "commits": 310,
+  "hours": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   5,
+   5,
+   11,
+   6,
+   16,
+   11,
+   3,
+   7,
+   8,
+   4,
+   0,
+   4,
+   8,
+   0,
+   7
+  ],
+  "fixes": 34,
+  "readmes": 16,
+  "burst": {
+   "n": 23,
+   "day": 170,
+   "repo": "nightdev_rep",
+   "log": [
+    [
+     "14:34",
+     "fix: replace devEngines with packageManager field for corepack compatibility"
+    ],
+    [
+     "14:35",
+     "fix: allow build scripts for prisma, esbuild, ssh2 in pnpm config"
+    ],
+    [
+     "14:37",
+     "fix: use .npmrc for pnpm build script permissions instead of package.json"
+    ],
+    [
+     "14:39",
+     "fix: remove --frozen-lockfile flag to allow pnpm build scripts"
+    ],
+    [
+     "14:40",
+     "fix: set PNPM_ONLY_BUILT_DEPENDENCIES env var in Dockerfile"
+    ],
+    [
+     "14:43",
+     "fix: upgrade pnpm to 11.8.0 for .npmrc build script support"
+    ],
+    [
+     "14:44",
+     "fix: sync packageManager version to 11.8.0 and simplify corepack setup"
+    ],
+    [
+     "14:47",
+     "fix: configure allowBuilds in pnpm-workspace.yaml for pnpm 11 build scripts"
+    ],
+    [
+     "14:49",
+     "fix: remove broken COPY for .prisma dir in Dockerfile"
+    ],
+    [
+     "14:54",
+     "fix: copy prisma.config.ts to production stage for db push"
+    ],
+    [
+     "15:38",
+     "fix: copy generated prisma source to production stage"
+    ],
+    [
+     "15:39",
+     "debug: add ls to check generated prisma files at runtime"
+    ],
+    [
+     "15:39",
+     "fix: copy prisma.config.ts to builder stage for consistent generation"
+    ],
+    [
+     "16:40",
+     "feat: add Terraform config for DigitalOcean infrastructure"
+    ],
+    [
+     "16:42",
+     "fix: restrict admin ports to admin IP only"
+    ],
+    [
+     "16:43",
+     "docs: add Terraform infra, Dokploy, and firewall docs to README"
+    ],
+    [
+     "17:14",
+     "fix: add DATABASE_URL env to schema datasource"
+    ],
+    [
+     "17:15",
+     "fix: move DATABASE_URL to schema instead of prisma config"
+    ],
+    [
+     "17:17",
+     "fix: use fallback URL in prisma config for build-time generation"
+    ],
+    [
+     "17:20",
+     "fix: copy prisma client to correct path for dist imports"
+    ]
+   ]
+  },
+  "repeat": {
+   "msg": "Update README.md",
+   "n": 4,
+   "times": [
+    "12-27",
+    "12-27",
+    "12-27",
+    "12-27"
+   ]
+  },
+  "notes": [
+   {
+    "before": "",
+    "mark": "frist",
+    "after": " commit",
+    "note": "typo0"
+   },
+   {
+    "before": "first commit",
+    "mark": "",
+    "after": "",
+    "note": "short1"
+   },
+   {
+    "before": "first project",
+    "mark": "",
+    "after": "",
+    "note": "short2"
+   }
+  ]
+ },
+ "midudev": {
+  "user": "midudev",
+  "name": "Miguel Ángel Durán",
+  "bio": "Te enseño Programación, IA y Desarrollo Web.…",
+  "repos": 256,
+  "born": [
+   {
+    "name": "cloudinary-claimable-cloud",
+    "dead": false
+   },
+   {
+    "name": "brechas.es",
+    "dead": false
+   },
+   {
+    "name": "homebrew-tap",
+    "dead": false
+   },
+   {
+    "name": "latte",
+    "dead": false
+   },
+   {
+    "name": "yearin.ai",
+    "dead": false
+   },
+   {
+    "name": "midulive",
+    "dead": false
+   },
+   {
+    "name": "upskilling-mwc-taller",
+    "dead": false
+   },
+   {
+    "name": "strands-sdk-video",
+    "dead": true
+   },
+   {
+    "name": "aprenderust-issues",
+    "dead": true
+   },
+   {
+    "name": "halloween-issues",
+    "dead": false
+   },
+   {
+    "name": "margarethamilton.dev",
+    "dead": false
+   },
+   {
+    "name": "better-claude",
+    "dead": false
+   },
+   {
+    "name": "mcp-higgsfield-landing",
+    "dead": false
+   },
+   {
+    "name": "runonweb.ai",
+    "dead": false
+   },
+   {
+    "name": "strands-midu-demo",
+    "dead": false
+   },
+   {
+    "name": "itsfree.ai",
+    "dead": false
+   },
+   {
+    "name": "tuweb.dev",
+    "dead": false
+   },
+   {
+    "name": "letigre.run",
+    "dead": false
+   },
+   {
+    "name": "spiderman-brand-new-day",
+    "dead": false
+   },
+   {
+    "name": "itsfree.dev",
+    "dead": false
+   },
+   {
+    "name": "mundial-de-clicks",
+    "dead": false
+   },
+   {
+    "name": "isbetter.ai",
+    "dead": false
+   }
+  ],
+  "bornCount": 37,
+  "deadCount": 8,
+  "langs": [
+   {
+    "name": "TypeScript",
+    "n": 19
+   },
+   {
+    "name": "Astro",
+    "n": 15
+   },
+   {
+    "name": "JavaScript",
+    "n": 6
+   },
+   {
+    "name": "HTML",
+    "n": 6
+   },
+   {
+    "name": "Ruby",
+    "n": 2
+   }
+  ],
+  "sample": 95,
+  "commits": 6215,
+  "hours": [
+   9,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   1,
+   11,
+   8,
+   18,
+   7,
+   2,
+   2,
+   2,
+   0,
+   0,
+   4,
+   3,
+   8,
+   16
+  ],
+  "fixes": 10,
+  "readmes": 5,
+  "burst": {
+   "n": 23,
+   "day": 361,
+   "repo": "spiderman-brand-new-day",
+   "log": [
+    [
+     "21:16",
+     "Track new repo: midudev/brechas.es"
+    ],
+    [
+     "22:45",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "22:45",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "22:45",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "22:45",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "22:45",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "22:45",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "22:45",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "22:45",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "23:06",
+     "runai 0.3.1: build with a bundled Bun 1.5.0 instead of pnpm"
+    ],
+    [
+     "23:36",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "23:36",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "23:36",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "23:36",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "23:36",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "23:36",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "23:36",
+     "chore(deps): migrate from pnpm to Bun 1.5.0"
+    ],
+    [
+     "23:45",
+     "fix(deploy): move the canonical host redirect to a Cloudflare rule"
+    ],
+    [
+     "23:45",
+     "ci(runai): record the reviewed ggml-rpc advisories that do not affect its binar…"
+    ],
+    [
+     "23:55",
+     "ci: install a checksum-pinned Bun without a third-party action"
+    ]
+   ]
+  },
+  "repeat": {
+   "msg": "chore(deps): migrate from pnpm to Bun 1…",
+   "n": 15,
+   "times": [
+    "12-28",
+    "12-28",
+    "12-28",
+    "12-28",
+    "12-28",
+    "12-28",
+    "12-28"
+   ]
+  },
+  "notes": [
+   {
+    "before": "silice 0.40.0",
+    "mark": "",
+    "after": "",
+    "note": "short0"
+   },
+   {
+    "before": "silice 0.39.0",
+    "mark": "",
+    "after": "",
+    "note": "short1"
+   },
+   {
+    "before": "midulive 0.6.0",
+    "mark": "",
+    "after": "",
+    "note": "short2"
+   }
+  ]
+ },
+ "torvalds": {
+  "user": "torvalds",
+  "name": "Linus Torvalds",
+  "bio": "",
+  "repos": 13,
+  "born": [
+   {
+    "name": "ScrollWheel",
+    "dead": true
+   },
+   {
+    "name": "HunspellColorize",
+    "dead": false
+   },
+   {
+    "name": "AudioNoise",
+    "dead": false
+   }
+  ],
+  "bornCount": 3,
+  "deadCount": 1,
+  "langs": [
+   {
+    "name": "C",
+    "n": 6
+   }
+  ],
+  "sample": 2,
+  "commits": 1410390,
+  "hours": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "fixes": 0,
+  "readmes": 0,
+  "burst": null,
+  "repeat": null,
+  "notes": [
+   {
+    "before": "Re: Acceptance criteria for documentation t…",
+    "mark": "",
+    "after": "",
+    "note": "short0"
+   }
+  ]
+ },
+ "sindresorhus": {
+  "user": "sindresorhus",
+  "name": "Sindre Sorhus",
+  "bio": "Full-Time Open-Sourcerer. Focused on Swift &…",
+  "repos": 1149,
+  "born": [
+   {
+    "name": "nz",
+    "dead": false
+   },
+   {
+    "name": "eslint-cssicorn",
+    "dead": false
+   },
+   {
+    "name": "finder-alias",
+    "dead": true
+   },
+   {
+    "name": "eslint-package-json",
+    "dead": false
+   },
+   {
+    "name": "gifkit",
+    "dead": false
+   },
+   {
+    "name": "which-command",
+    "dead": true
+   },
+   {
+    "name": "quote-js-string",
+    "dead": true
+   },
+   {
+    "name": "eslint-node-test",
+    "dead": false
+   },
+   {
+    "name": "test-extras",
+    "dead": true
+   },
+   {
+    "name": "is-filesystem-case-sensitive",
+    "dead": true
+   },
+   {
+    "name": "DSStore",
+    "dead": false
+   },
+   {
+    "name": "is-safe-filename",
+    "dead": true
+   },
+   {
+    "name": "terminal-query",
+    "dead": false
+   },
+   {
+    "name": "supports-terminal-graphics",
+    "dead": false
+   }
+  ],
+  "bornCount": 14,
+  "deadCount": 6,
+  "langs": [
+   {
+    "name": "JavaScript",
+    "n": 42
+   },
+   {
+    "name": "Swift",
+    "n": 1
+   },
+   {
+    "name": "CSS",
+    "n": 1
+   }
+  ],
+  "sample": 100,
+  "commits": 6718,
+  "hours": [
+   7,
+   3,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   28,
+   7,
+   6,
+   10,
+   4,
+   5,
+   0,
+   4,
+   2,
+   4,
+   14
+  ],
+  "fixes": 25,
+  "readmes": 0,
+  "burst": {
+   "n": 23,
+   "day": 349,
+   "repo": "cli-truncate",
+   "log": [
+    [
+     "13:24",
+     "`no-useless-boolean-cast`: Preserve `!!` needed for inferred type predicates (#…"
+    ],
+    [
+     "13:39",
+     "Fix `RangeError` when rounding very large numbers"
+    ],
+    [
+     "13:39",
+     "Fix precision loss and overflow when rounding large integers"
+    ],
+    [
+     "13:40",
+     "Fix empty `truncationCharacter` dropping all text at one column"
+    ],
+    [
+     "13:42",
+     "Clarify when requests are retried in the docs"
+    ],
+    [
+     "13:45",
+     "Ignore the `space` option when `truncationCharacter` is empty"
+    ],
+    [
+     "13:45",
+     "Keep a grapheme cluster together when a sequence falls inside it"
+    ],
+    [
+     "13:48",
+     "Fix `space` option being ignored with `preferTruncationOnSpace`"
+    ],
+    [
+     "13:48",
+     "Fix truncation character not inheriting colon-separated color codes"
+    ],
+    [
+     "13:48",
+     "Fix `preferTruncationOnSpace` for fractional columns"
+    ],
+    [
+     "13:48",
+     "Fix `preferTruncationOnSpace` leaving only blank text"
+    ],
+    [
+     "13:48",
+     "Fix output exceeding the columns when `truncationCharacter` does not fit"
+    ],
+    [
+     "13:49",
+     "Fix indent detection for CRLF files with blank lines"
+    ],
+    [
+     "13:51",
+     "Fix `space` option replacing the text when the padding does not fit"
+    ],
+    [
+     "13:52",
+     "Keep styles across newlines in the input"
+    ],
+    [
+     "13:52",
+     "Fix extra empty row for trailing spaces with `{wordWrap: false}`"
+    ],
+    [
+     "13:52",
+     "Keep leading whitespace other than spaces"
+    ],
+    [
+     "13:53",
+     "Clarify that the `trim` option only removes spaces"
+    ],
+    [
+     "13:53",
+     "Fix wrong results caused by inexact scaling"
+    ],
+    [
+     "13:53",
+     "Throw on unknown `roundingRule`"
+    ]
+   ]
+  },
+  "repeat": {
+   "msg": "5.0.0",
+   "n": 3,
+   "times": [
+    "12-10",
+    "12-17",
+    "12-24"
+   ]
+  },
+  "notes": [
+   {
+    "before": "`better-dom-traversing`: Omit `:scope` when…",
+    "mark": "",
+    "after": "",
+    "note": "late",
+    "v": "01:18"
+   },
+   {
+    "before": "`prefer-classlist-toggle`, `prefer-toggle-a…",
+    "mark": "",
+    "after": "",
+    "note": "novel",
+    "v": 105
+   },
+   {
+    "before": "3.1.0",
+    "mark": "",
+    "after": "",
+    "note": "short0"
+   },
+   {
+    "before": "5.0.0",
+    "mark": "",
+    "after": "",
+    "note": "short1"
+   }
+  ]
+ },
+ "antfu": {
+  "user": "antfu",
+  "name": "Anthony Fu",
+  "bio": "A ship in harbor is safe, but that is not wha…",
+  "repos": 393,
+  "born": [
+   {
+    "name": "vgpu-fluted-glass",
+    "dead": true
+   },
+   {
+    "name": "refined-github-userscript",
+    "dead": true
+   },
+   {
+    "name": "inbox",
+    "dead": false
+   },
+   {
+    "name": "npm-init-oidc",
+    "dead": true
+   },
+   {
+    "name": "nuxt-explicit-imports",
+    "dead": false
+   },
+   {
+    "name": "devbox",
+    "dead": false
+   },
+   {
+    "name": "dev-container",
+    "dead": false
+   },
+   {
+    "name": "furifont",
+    "dead": false
+   },
+   {
+    "name": "skills-pack",
+    "dead": false
+   },
+   {
+    "name": "pulls.review",
+    "dead": false
+   },
+   {
+    "name": "eslint-plugin-slop",
+    "dead": true
+   },
+   {
+    "name": "monogram-jora",
+    "dead": true
+   },
+   {
+    "name": "iframe-pane",
+    "dead": false
+   },
+   {
+    "name": "design",
+    "dead": false
+   },
+   {
+    "name": "intentracker",
+    "dead": true
+   },
+   {
+    "name": "mlit-json",
+    "dead": true
+   },
+   {
+    "name": "ghfs",
+    "dead": false
+   },
+   {
+    "name": "skills-npm",
+    "dead": false
+   },
+   {
+    "name": "skills",
+    "dead": false
+   }
+  ],
+  "bornCount": 19,
+  "deadCount": 7,
+  "langs": [
+   {
+    "name": "TypeScript",
+    "n": 32
+   },
+   {
+    "name": "HTML",
+    "n": 1
+   },
+   {
+    "name": "JavaScript",
+    "n": 1
+   }
+  ],
+  "sample": 92,
+  "commits": 4204,
+  "hours": [
+   1,
+   0,
+   1,
+   2,
+   1,
+   2,
+   5,
+   3,
+   4,
+   3,
+   0,
+   3,
+   1,
+   1,
+   15,
+   19,
+   3,
+   16,
+   4,
+   1,
+   6,
+   1,
+   0,
+   0
+  ],
+  "fixes": 18,
+  "readmes": 1,
+  "burst": {
+   "n": 46,
+   "day": 355,
+   "repo": "inbox",
+   "log": [
+    [
+     "14:22",
+     "fix(sync): auto-dismiss cached notifications across partial sync, throttled pol…"
+    ],
+    [
+     "14:24",
+     "feat(ui): polish Default Rules tab layout and controls"
+    ],
+    [
+     "14:24",
+     "chore: rename project to antfu/inbox"
+    ],
+    [
+     "14:25",
+     "ci: add macOS DMG release workflow and full CI gates"
+    ],
+    [
+     "14:30",
+     "feat: add update checker and self-update support"
+    ],
+    [
+     "14:34",
+     "feat(ui): remove browser collapse button and close page to placeholder"
+    ],
+    [
+     "14:38",
+     "feat(icon): redesign Inbox app icon without dot or opaque background"
+    ],
+    [
+     "14:40",
+     "feat: share ~/.antfu-inbox data dir across dev and dist builds"
+    ],
+    [
+     "14:43",
+     "fix(a11y): improve WCAG AA color contrast, keyboard focus, ARIA, and reduced mo…"
+    ],
+    [
+     "14:50",
+     "fix(build): use explicit semver for electron-updater instead of pnpm catalog"
+    ],
+    [
+     "14:50",
+     "feat(plugins,hub-ui): rewrite plugins and hub-ui with @ui-sdk and agent tools (…"
+    ],
+    [
+     "14:53",
+     "feat: install Refined GitHub extension by default and disable notifications use…"
+    ],
+    [
+     "15:02",
+     "feat(transformers): add transformerNotationFold (#1392)"
+    ],
+    [
+     "15:05",
+     "chore: update readme"
+    ],
+    [
+     "15:08",
+     "chore: release v0.2.0"
+    ],
+    [
+     "15:21",
+     "feat(transformers): port transformerInlayIconify (#1393)"
+    ],
+    [
+     "15:23",
+     "fix(ui): make repo count badge more compact with smaller icons"
+    ],
+    [
+     "15:26",
+     "fix(toolbar): hide item actions when browser route does not match active item"
+    ],
+    [
+     "15:27",
+     "feat: expose Refined GitHub extension options window"
+    ],
+    [
+     "15:28",
+     "feat: add sidebar right-click context menus and repository unsubscribe"
+    ]
+   ]
+  },
+  "repeat": null,
+  "notes": [
+   {
+    "before": "chore: release v53.6.0",
+    "mark": "",
+    "after": "",
+    "note": "late",
+    "v": "04:11"
+   },
+   {
+    "before": "fix(sync): auto-dismiss cached notification…",
+    "mark": "",
+    "after": "",
+    "note": "novel",
+    "v": 110
+   },
+   {
+    "before": "chore: update readme",
+    "mark": "",
+    "after": "",
+    "note": "short0"
+   },
+   {
+    "before": "chore: release v0.3.0",
+    "mark": "",
+    "after": "",
+    "note": "short1"
+   }
+  ]
+ },
+ "taylorotwell": {
+  "user": "taylorotwell",
+  "name": "Taylor Otwell",
+  "bio": "Creator of @laravel.",
+  "repos": 13,
+  "born": [
+   {
+    "name": "doppler",
+    "dead": false
+   },
+   {
+    "name": "tables",
+    "dead": false
+   },
+   {
+    "name": "rust-app",
+    "dead": false
+   },
+   {
+    "name": "express-app",
+    "dead": true
+   },
+   {
+    "name": "rails-app",
+    "dead": false
+   },
+   {
+    "name": "flask-app",
+    "dead": false
+   },
+   {
+    "name": "go-app",
+    "dead": false
+   },
+   {
+    "name": "hono-app",
+    "dead": false
+   },
+   {
+    "name": "laravel-managed-queue-calculator",
+    "dead": true
+   }
+  ],
+  "bornCount": 9,
+  "deadCount": 2,
+  "langs": [
+   {
+    "name": "Rust",
+    "n": 3
+   },
+   {
+    "name": "PHP",
+    "n": 2
+   },
+   {
+    "name": "JavaScript",
+    "n": 1
+   },
+   {
+    "name": "HTML",
+    "n": 1
+   },
+   {
+    "name": "Python",
+    "n": 1
+   }
+  ],
+  "sample": 95,
+  "commits": 31383,
+  "hours": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   2,
+   0,
+   11,
+   1,
+   7,
+   1,
+   0,
+   0,
+   0,
+   0,
+   4,
+   48,
+   10,
+   4,
+   2,
+   0,
+   4,
+   0,
+   0
+  ],
+  "fixes": 0,
+  "readmes": 0,
+  "burst": {
+   "n": 29,
+   "day": 359,
+   "repo": "go-framework",
+   "log": [
+    [
+     "16:00",
+     "Run RefreshDatabase migrations in the application context (#989)"
+    ],
+    [
+     "16:00",
+     "Limit AI conversation titles by character instead of byte (#988)"
+    ],
+    [
+     "16:01",
+     "Return nil for missing column defaults on MariaDB (#984)"
+    ],
+    [
+     "16:03",
+     "Claim stored AI approvals before running tools (#996)"
+    ],
+    [
+     "16:04",
+     "Keep open-ended OpenAI tool and output schemas out of strict mode (#981)"
+    ],
+    [
+     "16:04",
+     "Honor web search domain filters on OpenAI and xAI and reject them on Gemini (#9…"
+    ],
+    [
+     "16:05",
+     "Preserve OpenAI refusals and skip structured output repair for filtered replies…"
+    ],
+    [
+     "16:06",
+     "Accept null for optional AI fields and include it in nullable enums (#977)"
+    ],
+    [
+     "16:07",
+     "Read embedding batches from the selected cache store (#976)"
+    ],
+    [
+     "16:20",
+     "Drop the order from aggregate subqueries without a limit or offset (#998)"
+    ],
+    [
+     "16:29",
+     "Document the errors InsertOrIgnore may hide (#999)"
+    ],
+    [
+     "16:57",
+     "Handle nil search filters in Meilisearch and Typesense (#1004)"
+    ],
+    [
+     "16:57",
+     "Skip model updates for matching nil timestamps (#1003)"
+    ],
+    [
+     "16:58",
+     "Read stored column values before overwriting them in updates and upserts (#1006)"
+    ],
+    [
+     "16:58",
+     "Send text options to each AI provider in a failover chain (#1005)"
+    ],
+    [
+     "16:59",
+     "Keep AI step message edits out of conversation history (#1001)"
+    ],
+    [
+     "17:01",
+     "Keep completed tool results and resume delegated AI approvals with the parent (…"
+    ],
+    [
+     "17:06",
+     "Read stored columns before assigning plain values on MySQL and MariaDB (#1606)"
+    ],
+    [
+     "17:06",
+     "Reject unsupported null filters in Typesense and Meilisearch (#1605)"
+    ],
+    [
+     "17:08",
+     "Apply xAI text options after OpenAI defaults (#1604)"
+    ]
+   ]
+  },
+  "repeat": null,
+  "notes": [
+   {
+    "before": "Update facade docblocks",
+    "mark": "",
+    "after": "",
+    "note": "late",
+    "v": "02:09"
+   },
+   {
+    "before": "Release 0.2.1",
+    "mark": "",
+    "after": "",
+    "note": "short0"
+   },
+   {
+    "before": "Update CHANGELOG",
+    "mark": "",
+    "after": "",
+    "note": "short1"
+   },
+   {
+    "before": "document new features",
+    "mark": "",
+    "after": "",
+    "note": "short2"
+   }
+  ]
+ },
+ "gaearon": {
+  "user": "gaearon",
+  "name": "dan",
+  "bio": "",
+  "repos": 303,
+  "born": [
+   {
+    "name": "gonshor-birthday",
+    "dead": false
+   },
+   {
+    "name": "conway-refinement",
+    "dead": false
+   },
+   {
+    "name": "next-cc-activity-problem",
+    "dead": true
+   },
+   {
+    "name": "turbopack-seal-bug",
+    "dead": true
+   },
+   {
+    "name": "react-udv-bug",
+    "dead": false
+   },
+   {
+    "name": "woodshed",
+    "dead": true
+   }
+  ],
+  "bornCount": 6,
+  "deadCount": 3,
+  "langs": [
+   {
+    "name": "TypeScript",
+    "n": 4
+   },
+   {
+    "name": "Lean",
+    "n": 2
+   },
+   {
+    "name": "JavaScript",
+    "n": 2
+   }
+  ],
+  "sample": 68,
+  "commits": 532,
+  "hours": [
+   3,
+   5,
+   11,
+   1,
+   2,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   2,
+   1,
+   0,
+   9,
+   6,
+   3,
+   4,
+   1,
+   1,
+   8,
+   4,
+   3,
+   2
+  ],
+  "fixes": 9,
+  "readmes": 1,
+  "burst": {
+   "n": 9,
+   "day": 260,
+   "repo": "overreacted.io",
+   "log": [
+    [
+     "15:13",
+     "new post"
+    ],
+    [
+     "15:32",
+     "bla"
+    ],
+    [
+     "15:47",
+     "twk"
+    ],
+    [
+     "16:06",
+     "bla"
+    ],
+    [
+     "16:30",
+     "illustrate"
+    ],
+    [
+     "16:49",
+     "twk"
+    ],
+    [
+     "17:23",
+     "twek"
+    ],
+    [
+     "17:42",
+     "twk"
+    ],
+    [
+     "17:51",
+     "twk"
+    ]
+   ]
+  },
+  "repeat": {
+   "msg": "twk",
+   "n": 4,
+   "times": [
+    "09-18",
+    "09-18",
+    "09-18",
+    "09-18"
+   ]
+  },
+  "notes": [
+   {
+    "before": "fix",
+    "mark": "",
+    "after": "",
+    "note": "fix"
+   },
+   {
+    "before": "[Fiber] Fix old child left in the DOM after…",
+    "mark": "",
+    "after": "",
+    "note": "late",
+    "v": "02:18"
+   },
+   {
+    "before": "twk",
+    "mark": "",
+    "after": "",
+    "note": "short1"
+   }
+  ]
+ }
+}

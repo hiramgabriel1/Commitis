@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Expediente 2026: @hiramgabriel1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Caveat+Brush&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2433;--red:#c3202f;--type:"Courier Prime","Courier New",monospace;--form:"Public Sans",system-ui,sans-serif;--pen:"Caveat Brush","Bradley Hand",cursive}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#34474a;color:var(--ink);font-family:var(--form);display:flex;align-items:center;justify-content:center;gap:20px;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+.stage{position:relative;height:min(94dvh,900px);aspect-ratio:9/16;container-type:size;overflow:hidden;border-radius:6px;flex:none}
+.side{width:48px;height:48px;border:2px solid #dfe8e6;border-radius:50%;background:none;color:#dfe8e6;font-size:20px;flex:none}
+.side:disabled{opacity:.3;cursor:default}
+.s{--u:min(1cqw,.5625cqh);--e:max(0px,100cqh - 177.8*var(--u));position:absolute;inset:0;padding:calc(17*var(--u)) calc(7*var(--u)) calc(7*var(--u));visibility:hidden;overflow:hidden;font-size:calc(4.3*var(--u));line-height:1.35}
+.s.on{visibility:visible}
+.bars{--u:min(1cqw,.5625cqh);position:absolute;z-index:5;top:calc(3*var(--u));left:calc(4*var(--u));right:calc(4*var(--u));display:flex;gap:4px;align-items:center;pointer-events:none}
+.bars i{flex:1;height:4px;background:rgb(28 36 51/.25);overflow:hidden}
+.bars i::after{content:"";display:block;height:100%;background:var(--ink);transform:scaleX(0);transform-origin:left}
+.bars i.done::after{transform:none}
+.bars i.now::after{animation:fill 9s linear forwards}
+.paused .bars i.now::after{animation-play-state:paused}
+.last .bars i{background:rgb(255 255 255/.3)}.last .bars i::after{background:#fff}.last #pause{color:#fff}
+#pause{pointer-events:auto;width:44px;height:36px;border:0;background:none;font-size:13px;margin:-8px -8px -8px 0}
+@keyframes fill{to{transform:none}}
+h1,h2{font-family:var(--type);font-weight:700;line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:calc(8*var(--u))}
+.folio{display:flex;justify-content:space-between;border-bottom:1.5px solid;padding-bottom:calc(1.2*var(--u));margin-bottom:calc(5*var(--u));font-size:calc(3.3*var(--u));font-weight:600}
+.big{font:700 calc(44*var(--u))/.8 var(--type);letter-spacing:-.09em;margin-left:calc(-2.5*var(--u))}
+.type{font-family:var(--type)}
+.pen{font-family:var(--pen);color:var(--red);font-size:calc(7*var(--u));line-height:1}
+.stamp{position:absolute;border:calc(.9*var(--u)) solid var(--red);color:var(--red);font-weight:800;text-transform:uppercase;padding:calc(1.6*var(--u)) calc(3*var(--u));line-height:1.05;text-align:center;rotate:-9deg;mix-blend-mode:multiply}
+.foot{position:absolute;left:calc(7*var(--u));right:calc(7*var(--u));bottom:calc(7*var(--u))}
+
+/* 1 carpeta */
+.s0{background:#c9a862}
+.s0 .folder{position:absolute;inset:calc(27*var(--u)) 0 0;background:#e2c684;padding:calc(12*var(--u)) calc(7*var(--u))}
+.s0 .folder::before{content:"Letra H";position:absolute;left:calc(7*var(--u));bottom:100%;height:calc(9*var(--u));width:calc(40*var(--u));background:#e2c684;border-radius:calc(2*var(--u)) calc(2*var(--u)) 0 0;padding:calc(2.6*var(--u)) calc(4*var(--u));font-weight:600;font-size:calc(3.6*var(--u))}
+.s0 h1{font-size:calc(15*var(--u));margin-bottom:calc(9*var(--u))}
+.s0 dl{display:grid;grid-template-columns:auto 1fr;gap:calc(2*var(--u)) calc(5*var(--u))}
+.s0 dt{font-weight:600}.s0 dd{font-family:var(--type);border-bottom:1px solid rgb(28 36 51/.5)}
+.s0 .stamp{right:calc(8*var(--u));top:calc(133*var(--u) + .4*var(--e));font-size:calc(8*var(--u))}
+/* 2 antecedentes */
+.s1{background:#b9dbc6}
+.s1 .row{display:flex;gap:calc(5*var(--u));align-items:flex-end;margin-bottom:calc(6*var(--u))}
+.s1 .row p{font-size:calc(5*var(--u));font-weight:600;line-height:1.2}
+.s1 ul{list-style:none;padding:0;columns:2;column-gap:calc(5*var(--u));font:400 calc(4*var(--u))/1 var(--type)}
+.s1 li{padding:calc(1.55*var(--u) + .025*var(--e)) 0;border-bottom:1px solid rgb(28 36 51/.25);break-inside:avoid}
+.s1 li span{background:linear-gradient(var(--red),var(--red)) 0 45%/0 calc(.6*var(--u)) no-repeat}
+.s1 li.x span{background-size:100% calc(.6*var(--u))}
+.on.s1 li.x span{animation:strike .25s both;animation-delay:calc(.7s + var(--i)*.09s)}
+@keyframes strike{from{background-size:0 calc(.6*var(--u))}}
+.s1 li:not(.x){font-weight:700}
+/* 3 electro */
+.s2{background-color:#f8d3d6;background-image:linear-gradient(#eba5ac 1px,transparent 1px),linear-gradient(90deg,#eba5ac 1px,transparent 1px),linear-gradient(#f1bcc1 1px,transparent 1px),linear-gradient(90deg,#f1bcc1 1px,transparent 1px);background-size:calc(10*var(--u)) calc(10*var(--u)),calc(10*var(--u)) calc(10*var(--u)),calc(2*var(--u)) calc(2*var(--u)),calc(2*var(--u)) calc(2*var(--u))}
+.s2 svg{position:absolute;left:0;top:calc(46*var(--u));width:calc(100*var(--u));height:calc(126*var(--u) + var(--e));overflow:visible}
+.s2 svg text{font:600 3.3px var(--form);fill:var(--ink)}
+.s2 path{fill:none;stroke:var(--ink);stroke-width:.65;stroke-linejoin:round}
+.on.s2 .trace{stroke-dasharray:1;animation:draw 3.2s linear both}
+@keyframes draw{from{stroke-dashoffset:1}}
+.s2 .flat{position:absolute;left:calc(44*var(--u));top:calc(112*var(--u));right:calc(5*var(--u))}
+.s2 .flat b{display:block;font:700 calc(13.5*var(--u))/1 var(--type);letter-spacing:-.1em;white-space:nowrap;color:var(--red)}
+.on.s2 .flat{animation:fade .4s 2.2s both}
+@keyframes fade{from{opacity:0}}
+/* 4 urgencias */
+.s3{background:#f1d44c}
+.s3 .row{display:flex;gap:calc(5*var(--u));align-items:flex-end}
+.s3 .row p{font-size:calc(5*var(--u));font-weight:600;line-height:1.2}
+.s3 .big{font-size:calc(38*var(--u))}
+.s3 ol{list-style:none;padding:0;margin-top:calc(5*var(--u));font:400 calc(3.35*var(--u))/calc(4.65*var(--u) + .035*var(--e)) var(--type)}
+.s3 li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.s3 li b{margin-right:calc(2*var(--u))}
+.on.s3 li{animation:fade .01s both;animation-delay:calc(.4s + var(--i)*.13s)}
+/* 5 alergia */
+.s4{background:#bcd3ec}
+.s4 .entry{font-family:var(--type)}
+.s4 .entry b{display:block;font-size:calc(7.4*var(--u));line-height:1.1;letter-spacing:-.03em}
+.s4 .gap{margin:calc(4*var(--u)) 0 calc(4*var(--u)) calc(3*var(--u));padding:calc(5*var(--u) + .25*var(--e)) 0 calc(5*var(--u) + .25*var(--e)) calc(7*var(--u));border-left:calc(1.2*var(--u)) solid var(--red);transform-origin:top}
+.s4 .gap .big{color:var(--red);font-size:calc(46*var(--u))}
+.s4 .gap p{font-weight:600;font-size:calc(5*var(--u));margin-top:calc(2*var(--u))}
+.on.s4 .gap{animation:fade .5s .5s both}.on.s4 .after{animation:fade .3s 1.2s both}
+/* 6 readme */
+.s5{background:#ee9d7c}
+.s5 .slips{position:absolute;left:calc(7*var(--u));right:calc(7*var(--u));top:calc(56*var(--u));height:calc(80*var(--u))}
+.s5 .slip{position:absolute;width:calc(68*var(--u));padding:calc(3*var(--u)) calc(4*var(--u));background:#fdfcf6;border:1px solid rgb(28 36 51/.35);font:700 calc(5*var(--u))/1.2 var(--type);display:flex;justify-content:space-between;left:calc(var(--x)*var(--u));top:calc(var(--i)*(10.5*var(--u) + .11*var(--e)));rotate:var(--r)}
+.slip span{font-weight:400}
+.on.s5 .slip{animation:drop .22s cubic-bezier(.2,.8,.3,1) both;animation-delay:calc(.4s + var(--i)*.24s)}
+@keyframes drop{from{opacity:0;transform:translateY(-14%) scale(1.12)}}
+/* 7 caligrafía */
+.s5 .pen{color:var(--ink)}
+.s6{background:#fbfbf7}
+.s6 ul{list-style:none;padding:0;margin-top:calc(8*var(--u))}
+.s6 li{padding:calc(3*var(--u) + .07*var(--e)) 0 calc(2.4*var(--u) + .07*var(--e));border-bottom:1px solid #a9bfdc;font:700 calc(6*var(--u))/1.05 var(--type);letter-spacing:-.03em}
+.s6 mark{background:none;color:inherit;text-decoration:underline wavy var(--red) calc(.5*var(--u));text-underline-offset:calc(.7*var(--u))}
+.s6 .pen{display:block;font-weight:400;letter-spacing:0;font-size:calc(7*var(--u));margin-top:calc(1.4*var(--u))}
+.on.s6 .pen{animation:fade .3s both;animation-delay:calc(.6s + var(--i)*.55s)}
+/* 8 diagnóstico */
+.s7{background:#17504e;color:#fff;padding-top:calc(13*var(--u))}
+.s7 canvas{display:block;width:calc(86*var(--u));height:auto;margin:calc(4*var(--u) + .4*var(--e)) auto 0}
+.on.s7 canvas{animation:drop .35s cubic-bezier(.2,.8,.3,1) both}
+.s7 .acts{display:flex;gap:calc(3*var(--u));justify-content:center;margin-top:calc(6*var(--u))}
+.s7 button{min-height:44px;padding:0 calc(5*var(--u));border:2px solid #fff;background:none;font-weight:600;border-radius:4px;font-size:max(14px,calc(3.8*var(--u)))}
+.s7 .main{background:#fff;color:#17504e}
+.on .stamp{animation:thump .28s .7s cubic-bezier(.2,.8,.3,1) both}
+@keyframes thump{from{opacity:0;transform:scale(1.7)}}
+@media(max-width:640px){.side{display:none}.stage{width:100vw;height:100dvh;aspect-ratio:auto;border-radius:0}}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important}#pause{display:none}}
+</style>
+</head>
+<body>
+<button class="side" id="prev" aria-label="Hoja anterior">←</button>
+<main class="stage" id="stage" aria-live="polite">
+  <div class="bars" id="bars"></div>
+
+  <section class="s s0"><div class="folder">
+    <h1>Expediente<br>clínico<br>2026</h1>
+    <dl><dt>Paciente</dt><dd>@hiramgabriel1</dd><dt>Ocupación</dt><dd>Backend Developer</dd><dt>Repos</dt><dd>164 y contando</dd><dt>Ingresó</dt><dd>por su propio pie</dd></dl>
+  </div><div class="stamp">Confidencial<br>(es público)</div></section>
+
+  <section class="s s1"><div class="folio"><span>Antecedentes</span><span>Hoja 1</span></div>
+    <div class="row"><div class="big">22</div><p>repos nuevos en un año. 17 no recibieron otro push después del primer día.</p></div>
+    <ul id="repos"></ul>
+    <p class="pen foot">Nacen sanos. Nadie los visita.</p></section>
+
+  <section class="s s2"><div class="folio"><span>Electrocardiograma</span><span>Hoja 2</span></div>
+    <h2>Tu corazón en 365 días</h2>
+    <svg viewBox="0 0 100 126" role="img" aria-label="Contribuciones por día en 2026. Pico de 119 el 23 de abril. Sin actividad del 20 de julio al 29 de agosto." id="ecg"></svg>
+    <div class="flat"><b>41 días</b>sin pulso, del 20 de julio al 29 de agosto. Se le dio por muerto. Volvió con Java.</div></section>
+
+  <section class="s s3"><div class="folio"><span>Ingreso a urgencias</span><span>Hoja 3</span></div>
+    <div class="row"><div class="big">20</div><p>fixes en 3 horas para meter Prisma en un Docker. 20 de junio, sábado.</p></div>
+    <ol id="log"></ol>
+    <p class="pen foot">«Ya casi», insiste el paciente.</p></section>
+
+  <section class="s s4"><div class="folio"><span>Alergias</span><span>Hoja 4</span></div>
+    <div class="entry">23 de abril, 11:08<b>persist data from clerk</b></div>
+    <div class="gap"><div class="big">34</div><p>minutos duró la relación</p></div>
+    <div class="entry after">23 de abril, 11:42<b>fix: removed clerk</b></div>
+    <p class="pen foot">Reacción inmediata. Evitar SDKs de auth antes de comer.</p></section>
+
+  <section class="s s5"><div class="folio"><span>Conducta repetitiva</span><span>Hoja 5</span></div>
+    <h2>7 veces el mismo README en 10 minutos</h2>
+    <div class="slips" id="slips"></div>
+    <p class="pen foot">Recayó el 27 de diciembre. Cinco más.</p></section>
+
+  <section class="s s6"><div class="folio"><span>Prueba de escritura</span><span>Hoja 6</span></div>
+    <h2>Escribe «endpoint», por favor</h2>
+    <ul>
+      <li>feat: <mark>endpoitn</mark> to save…<span class="pen" style="--i:0">Casi.</span></li>
+      <li>feat: <mark>endpint</mark> to view…<span class="pen" style="--i:1">Respire.</span></li>
+      <li>feat: <mark>ednpoint</mark> to auto…<span class="pen" style="--i:2">Lo subió dos veces.</span></li>
+      <li><mark>frist</mark> commit<span class="pen" style="--i:3">Ni siquiera era endpoint.</span></li>
+      <li>feat: error<span class="pen" style="--i:4">Por fin, honestidad.</span></li>
+    </ul></section>
+
+  <section class="s s7"><canvas id="card" width="1080" height="1500" role="img" aria-label="Diagnóstico: Primercommitis crónica. Receta: terminar un repo antes de abrir otro."></canvas>
+    <div class="acts"><button class="main" id="save">Descargar diagnóstico</button><button id="again">Repetir</button></div></section>
+</main>
+<button class="side" id="next" aria-label="Hoja siguiente">→</button>
+
+<script>
+// Datos públicos de GitHub, tomados el 31 de diciembre de 2026.
+const DAILY=[0,2,8,0,14,37,6,8,34,0,0,0,0,4,2,0,18,24,10,4,18,24,2,16,12,2,16,0,0,0,2,0,2,6,0,3,0,9,13,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,3,0,0,1,0,0,0,0,0,0,0,0,6,9,12,5,16,2,3,9,0,14,0,0,0,0,0,0,1,0,0,0,0,0,0,1,8,6,2,3,9,9,23,45,15,0,0,21,46,119,23,16,22,32,17,37,23,1,0,3,38,20,1,1,2,12,7,13,2,32,35,30,10,14,5,21,2,0,4,5,2,7,33,25,68,45,27,30,2,0,13,11,6,7,5,4,7,9,0,0,4,0,0,5,42,24,10,26,4,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,6,0,0,0,0,0,0,0,4,0,0,16,8,3,3,0,6,0,2,4,0,1,8,0,0,0,0,0,0,5,32,2,10,23,18,6,0,3,15,0,7,0,1,12,0,6,0,7,0,0,2,30,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,3,1,0,0,7,5,9,0,0];
+// [nombre, 1 si no recibió otro push pasadas 24 horas de su creación]
+const REPOS=[["glowShot",0],["scuba-cat",1],["Huntleads",1],["rubyflow-frontend",1],["demo",1],["hasper.sh",0],["yarda-app",1],["devshub-cli",1],["Rflow",0],["Rflow-api",0],["guapets",1],["nightdev_rep",0],["Monty",1],["Portpeek",1],["searchUsersJ",1],["Instantia-FE",1],["Instantia-BE",1],["valy-fe",1],["anydesk-config",1],["hologram-nairin",1],["ValyApp",1],["ALoveStoryYear",1]];
+const LOG=[["14:34", "fix: replace devEngines with packageManager field for corepack compatibility"], ["14:35", "fix: allow build scripts for prisma, esbuild, ssh2 in pnpm config"], ["14:37", "fix: use .npmrc for pnpm build script permissions instead of package.json"], ["14:39", "fix: remove --frozen-lockfile flag to allow pnpm build scripts"], ["14:40", "fix: set PNPM_ONLY_BUILT_DEPENDENCIES env var in Dockerfile"], ["14:43", "fix: upgrade pnpm to 11.8.0 for .npmrc build script support"], ["14:44", "fix: sync packageManager version to 11.8.0 and simplify corepack setup"], ["14:47", "fix: configure allowBuilds in pnpm-workspace.yaml for pnpm 11 build scripts"], ["14:49", "fix: remove broken COPY for .prisma dir in Dockerfile"], ["14:54", "fix: copy prisma.config.ts to production stage for db push"], ["15:38", "fix: copy generated prisma source to production stage"], ["15:39", "fix: copy prisma.config.ts to builder stage for consistent generation"], ["16:42", "fix: restrict admin ports to admin IP only"], ["17:14", "fix: add DATABASE_URL env to schema datasource"], ["17:15", "fix: move DATABASE_URL to schema instead of prisma config"], ["17:17", "fix: use fallback URL in prisma config for build-time generation"], ["17:20", "fix: copy prisma client to correct path for dist imports"], ["17:24", "fix: copy compiled prisma client to correct path"], ["17:28", "fix: copy compiled prisma client to /app/generated/ for correct import resolution"], ["17:31", "fix: replace .ts imports with .js in generated prisma files"]];
+const README=["13:30","13:32","13:35","13:36","13:38","13:39","13:39"];
+const $=id=>document.getElementById(id);
+const li=(parent,i,...kids)=>{const e=document.createElement('li');e.style.setProperty('--i',i);e.append(...kids);parent.append(e);return e};
+const el=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+let dead=0;
+REPOS.forEach(([n,x])=>{const e=li($('repos'),x?dead++:0,el('span',n));if(x)e.className='x'});
+LOG.forEach(([t,m],i)=>li($('log'),i,el('b',t),m));
+README.forEach((t,i)=>{const e=el('div','README.md');e.className='slip';e.append(el('span',t));
+  e.style.cssText=`--i:${i};--x:${[2,14,5,17,0,12,7][i]};--r:${[-2,1.5,-1,2.5,-3,1,-1.5][i]}deg`;$('slips').append(e)});
+
+// El trazo corre hacia abajo: un día por paso, pico hacia la derecha.
+const X=17,W=v=>X+v/119*62,months=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+function drawEcg(){
+  const r=$('stage').getBoundingClientRect(),u=Math.min(r.width/100,r.height/177.8),H=126+Math.max(0,r.height/u-177.8);
+  const Y=i=>i/364*(H-4)+2;
+  let d=`M${X} ${Y(0)}`;DAILY.forEach((v,i)=>{d+=v?`L${X} ${Y(i-.5)}L${W(v)} ${Y(i)}L${X} ${Y(i+.5)}`:`L${X} ${Y(i)}`});
+  $('ecg').setAttribute('viewBox',`0 0 100 ${H}`);
+  $('ecg').innerHTML=months.map((m,i)=>`<text x="5" y="${Y((Date.UTC(2026,i,1)-Date.UTC(2026,0,1))/864e5)+2.4}">${m}</text>`).join('')
+   +`<path class="trace" pathLength="1" d="${d}"/><path d="M${X} ${Y(200)}V${Y(240)}" style="stroke:var(--red);stroke-width:1.4"/><text x="81" y="${Y(112)+1.2}">119</text>`;
+  document.querySelector('.flat').style.top=`calc(${46+Y(200)-4}*var(--u))`;
+}
+drawEcg();addEventListener('resize',drawEcg);
+
+async function drawCard(){
+  try{await Promise.all(['700 90px "Courier Prime"','400 40px "Courier Prime"','800 40px "Public Sans"','600 36px "Public Sans"','400 80px "Caveat Brush"'].map(f=>document.fonts.load(f)))}catch{}
+  const c=$('card').getContext('2d'),ink='#1c2433',red='#c3202f';
+  const T=(s,x,y,f,col=ink)=>{c.font=f;c.fillStyle=col;c.fillText(s,x,y)};
+  const type='"Courier Prime","Courier New",monospace',form='"Public Sans",system-ui,sans-serif',pen='"Caveat Brush",cursive';
+  const line=y=>{c.fillStyle=ink;c.fillRect(70,y,940,3)};
+  c.fillStyle='#fbfbf7';c.fillRect(0,0,1080,1500);
+  T('Diagnóstico 2026',70,115,`800 44px ${form}`);c.textAlign='right';T('@hiramgabriel1',1010,115,`400 40px ${type}`);c.textAlign='left';line(145);
+  c.letterSpacing='-5px';T('Primer-',62,310,`700 176px ${type}`);T('commitis',62,465,`700 176px ${type}`);T('crónica',62,620,`700 176px ${type}`);c.letterSpacing='0px';
+  line(690);
+  [['22','repos abiertos'],['17','de un solo día'],['41','días sin pulso']].forEach(([n,l],i)=>{const x=70+i*325;T(n,x,825,`700 130px ${type}`,red);T(l,x,875,`600 34px ${form}`)});
+  line(925);
+  T('Receta',70,1000,`800 44px ${form}`);
+  ['Terminar 1 repo antes de abrir otro.','Endpoint: escribirlo 10 veces al día.','README: una edición cada 8 horas.'].forEach((s,i)=>T(s,70,1070+i*62,`400 40px ${type}`));
+  T('Pronóstico: abre otro repo el lunes.',70,1335,`400 66px ${pen}`,red);
+  T('Hecho con datos públicos de GitHub',70,1440,`600 30px ${form}`);
+}
+drawCard();
+
+const S=[...document.querySelectorAll('.s')],stage=$('stage');let at=0;
+S.forEach(()=>$('bars').append(document.createElement('i')));
+const pause=el('button','❚❚');pause.id='pause';pause.setAttribute('aria-label','Pausar');$('bars').append(pause);
+const bars=[...$('bars').querySelectorAll('i')];
+function go(n){at=Math.max(0,Math.min(S.length-1,n));
+  S.forEach((s,i)=>s.classList.toggle('on',i===at));
+  bars.forEach((b,i)=>{b.className=i<at||at===S.length-1?'done':i===at?'now':''});
+  stage.classList.toggle('last',at===S.length-1);$('prev').disabled=!at;$('next').disabled=at===S.length-1;
+  history.replaceState(null,'','#'+(at+1))}
+function toggle(){const p=stage.classList.toggle('paused');pause.textContent=p?'▶':'❚❚';pause.setAttribute('aria-label',p?'Reanudar':'Pausar')}
+$('bars').addEventListener('animationend',()=>go(at+1));
+pause.onclick=e=>{e.stopPropagation();toggle()};
+$('prev').onclick=()=>go(at-1);$('next').onclick=()=>go(at+1);
+$('again').onclick=e=>{e.stopPropagation();go(0)};
+$('save').onclick=e=>{e.stopPropagation();$('card').toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='diagnostico-2026-hiramgabriel1.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1e3)})};
+stage.onclick=e=>{if(e.target.closest('button'))return;const r=stage.getBoundingClientRect();go(at+((e.clientX-r.left)<r.width/3?-1:1))};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(at+1);else if(e.key==='ArrowLeft')go(at-1);else if(e.key===' '&&!e.target.closest('button')){e.preventDefault();toggle()}});
+go((parseInt(location.hash.slice(1))||1)-1);
+</script>
+</body>
+</html>

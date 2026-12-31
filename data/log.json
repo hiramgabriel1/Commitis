@@ -1,0 +1,82 @@
+[
+[
+"14:34",
+"fix: replace devEngines with packageManager field for corepack compatibility"
+],
+[
+"14:35",
+"fix: allow build scripts for prisma, esbuild, ssh2 in pnpm config"
+],
+[
+"14:37",
+"fix: use .npmrc for pnpm build script permissions instead of package.json"
+],
+[
+"14:39",
+"fix: remove --frozen-lockfile flag to allow pnpm build scripts"
+],
+[
+"14:40",
+"fix: set PNPM_ONLY_BUILT_DEPENDENCIES env var in Dockerfile"
+],
+[
+"14:43",
+"fix: upgrade pnpm to 11.8.0 for .npmrc build script support"
+],
+[
+"14:44",
+"fix: sync packageManager version to 11.8.0 and simplify corepack setup"
+],
+[
+"14:47",
+"fix: configure allowBuilds in pnpm-workspace.yaml for pnpm 11 build scripts"
+],
+[
+"14:49",
+"fix: remove broken COPY for .prisma dir in Dockerfile"
+],
+[
+"14:54",
+"fix: copy prisma.config.ts to production stage for db push"
+],
+[
+"15:38",
+"fix: copy generated prisma source to production stage"
+],
+[
+"15:39",
+"fix: copy prisma.config.ts to builder stage for consistent generation"
+],
+[
+"16:42",
+"fix: restrict admin ports to admin IP only"
+],
+[
+"17:14",
+"fix: add DATABASE_URL env to schema datasource"
+],
+[
+"17:15",
+"fix: move DATABASE_URL to schema instead of prisma config"
+],
+[
+"17:17",
+"fix: use fallback URL in prisma config for build-time generation"
+],
+[
+"17:20",
+"fix: copy prisma client to correct path for dist imports"
+],
+[
+"17:24",
+"fix: copy compiled prisma client to correct path"
+],
+[
+"17:28",
+"fix: copy compiled prisma client to /app/generated/ for correct import resolution"
+],
+[
+"17:31",
+"fix: replace .ts imports with .js in generated prisma files"
+]
+]
