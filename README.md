@@ -8,6 +8,8 @@
 
 No login. No database. Public data only.
 
+**[Get your diagnosis at commitiss.vercel.app](https://commitiss.vercel.app/en)**
+
 ![Eight pages from the medical record of @hiramgabriel1](docs/story-en.png)
 
 <p align="center"><i>A real patient. The author, in fact.</i></p>

@@ -8,6 +8,8 @@
 
 Sin login. Sin base de datos. Solo datos públicos.
 
+**[Pide tu diagnóstico en commitiss.vercel.app](https://commitiss.vercel.app/)**
+
 ![Ocho hojas del expediente de @hiramgabriel1](docs/story-es.png)
 
 <p align="center"><i>Paciente real. De hecho, es el autor.</i></p>
